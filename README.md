@@ -67,7 +67,22 @@ location /app/ {
 }
 ```
 
-## Plans
+## Website Homepage
 
-My idea is to host my apps in a kind of gallery on my website. This is
-an important proof-of-concept for that.
+Nothing really to see here, other than a link to the Flask app.
+
+My idea is to host my apps in a kind of gallery on my website. This
+repo is, at its core, a basic proof-of-concept for that, which is
+meant to be expanded.
+
+```html
+<!DOCTYPE html>
+<h1>My website!</h1>
+<p>This is my website. Thanks for stopping by!</p>
+<p>Now my website is live!</p>
+
+<a href="/app">Goto App</a> 
+```
+
+
+
